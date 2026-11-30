@@ -1,0 +1,34 @@
+SITE DE INSCRIÇÃO - TREINAMENTO CIPA
+
+ARQUIVOS
+  index.html                 página do site
+  css/style.css              visual
+  js/config.js               data, horário, local e recebimento (edite aqui)
+  js/script.js               funcionamento do formulário
+  img/destaque.jpg           imagem do topo
+  google-planilha/Codigo.gs  código para gravar as inscrições
+
+COMO ABRIR
+  Extraia o ZIP e dê dois cliques em index.html.
+
+ATENÇÃO
+  Sem configurar o recebimento, o site fica em MODO DE TESTE
+  e nenhuma inscrição é salva.
+
+RECEBER AS INSCRIÇÕES EM UMA PLANILHA GOOGLE
+  1. Crie uma planilha em branco no Google Planilhas.
+  2. Menu Extensões > Apps Script.
+  3. Apague o conteúdo, cole o de google-planilha/Codigo.gs e salve.
+  4. Implantar > Nova implantação > tipo "App da Web".
+  5. Executar como: "Eu". Quem pode acessar: "Qualquer pessoa".
+  6. Autorize e copie o link terminado em /exec.
+  7. Em js/config.js, cole o link em urlPlanilha.
+  8. Faça uma inscrição de teste e confira a aba "Inscrições".
+
+ALTERNATIVA: WHATSAPP
+  Deixe urlPlanilha vazio e preencha whatsapp em js/config.js.
+  A pessoa precisa enviar a mensagem para concluir a inscrição.
+
+PUBLICAR
+  Envie a pasta inteira para uma hospedagem de sites estáticos
+  (por exemplo Netlify ou GitHub Pages) e compartilhe o link.

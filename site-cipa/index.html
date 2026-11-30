@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treinamento CIPA | Inscrição</title>
+  <meta name="description" content="Inscreva-se no treinamento da CIPA sobre segurança no trabalho e prevenção de acidentes.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#inicio" class="marca"><span class="cruz" aria-hidden="true"></span> CIPA</a>
+      <nav>
+        <a href="#convite">Convite</a>
+        <a href="#temas">Temas</a>
+        <a href="#inscricao" class="botao botao-pequeno">Inscreva-se</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="destaque">
+      <div class="container destaque-grade">
+        <div>
+          <p class="selo">Todos estão oficialmente convidados</p>
+          <h1>Treinamento da <span>CIPA</span></h1>
+          <p class="slogan">Segurança em primeiro lugar. Marcola no comando, ninguém se machuca!</p>
+          <ul class="detalhes">
+            <li><small>Data</small><strong data-config="data"></strong></li>
+            <li><small>Horário</small><strong data-config="horario"></strong></li>
+            <li><small>Local</small><strong data-config="local"></strong></li>
+          </ul>
+          <a href="#inscricao" class="botao">Quero participar</a>
+        </div>
+        <img src="img/destaque.jpg" width="427" height="426" alt="Profissional com colete e capacete da CIPA apontando para a câmera">
+      </div>
+    </section>
+
+    <section id="convite" class="secao">
+      <div class="container estreito">
+        <h2>O convite</h2>
+        <p>Galera, todos estão oficialmente convidados para o treinamento da CIPA!</p>
+        <p>Nosso ilustre presidente, <strong>Marcos Vinícius (vulgo Marcola)</strong>, estará conduzindo uma palestra de extrema importância, trazendo valiosos ensinamentos sobre segurança no trabalho, prevenção de acidentes e como exercer nossas funções com eficiência, responsabilidade e, principalmente, preservando a integridade física de todos.</p>
+        <p>Contamos com a presença de todos para esse momento de muito aprendizado, conscientização e, quem sabe, algumas histórias inspiradoras do nosso presidente.</p>
+      </div>
+    </section>
+
+    <section id="temas" class="secao secao-clara">
+      <div class="container">
+        <h2>O que vamos ver</h2>
+        <div class="cartoes">
+          <article><span>1</span><h3>Segurança no trabalho</h3><p>Cuidados que fazem parte da rotina de cada função.</p></article>
+          <article><span>2</span><h3>Prevenção de acidentes</h3><p>Como perceber riscos e agir antes que algo aconteça.</p></article>
+          <article><span>3</span><h3>Eficiência e responsabilidade</h3><p>Trabalhar bem, seguindo os procedimentos.</p></article>
+          <article><span>4</span><h3>Integridade física</h3><p>Cuide de você e cuide do seu colega.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscricao" class="secao">
+      <div class="container estreito">
+        <h2>Faça sua inscrição</h2>
+        <p>Preencha os campos abaixo para confirmar sua presença.</p>
+
+        <form id="formulario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" maxlength="100" required>
+            <p class="erro" id="erro-nome"></p>
+          </div>
+          <div class="linha">
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+              <p class="erro" id="erro-email"></p>
+            </div>
+            <div class="campo">
+              <label for="telefone">WhatsApp</label>
+              <input id="telefone" name="telefone" type="tel" autocomplete="tel-national" placeholder="(00) 00000-0000" required>
+              <p class="erro" id="erro-telefone"></p>
+            </div>
+          </div>
+          <div class="linha">
+            <div class="campo">
+              <label for="setor">Setor</label>
+              <input id="setor" name="setor" type="text" maxlength="60" required>
+              <p class="erro" id="erro-setor"></p>
+            </div>
+            <div class="campo">
+              <label for="funcao">Função</label>
+              <input id="funcao" name="funcao" type="text" maxlength="60" required>
+              <p class="erro" id="erro-funcao"></p>
+            </div>
+          </div>
+          <div class="campo">
+            <label class="aceite">
+              <input id="aceite" name="aceite" type="checkbox" required>
+              <span>Autorizo o uso destes dados somente para organizar o treinamento e registrar a presença.</span>
+            </label>
+            <p class="erro" id="erro-aceite"></p>
+          </div>
+          <button type="submit" class="botao botao-largo">Confirmar inscrição</button>
+          <p id="retorno" class="retorno" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Segurança em primeiro lugar. Marcola no comando, ninguém se machuca!</strong></p>
+    <p>CIPA: Comissão Interna de Prevenção de Acidentes e de Assédio</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
